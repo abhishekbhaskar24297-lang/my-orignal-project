@@ -1,0 +1,7 @@
+{
+  "name": "ChaiFinder",
+  "description": "Your Local Tea Shop & Menu Companion for Kerala. Find the best Chayakadas and real-time snack availability nearby.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
